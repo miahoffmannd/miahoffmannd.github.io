@@ -4,6 +4,26 @@ layout: default
 
 # News
 
+## November 5, 2026: Mia and Bethany Sloane present two virtual sessions on do-it-yourself assistive technology and adaptive equipment at Therapies in the School.
+
+## September 2026: Mia attends the Rising Stars in Mechanical Engineering Workshop at Stanford University.
+
+## August 1, 2026: Paper on physical activity and posture during partial bodyweight supported play is published in Developmental Neurorehabilitation. [[link]](https://doi.org/10.1080/17518423.2026.2711427)
+
+## July 2026: Mia gives two podium presentations and co-presents a symposium at the World Congress of Biomechanics in Vancouver, BC.
+
+## 2026: Mia completes her PhD at the University of Washington and joins The Ohio State University as a postdoctoral scholar, supported by the President's Postdoctoral Scholars Program.
+
+## May 2026: Mia receives the University of Washington Graduate School Medal. [[link]](https://grad.uw.edu/2026-graduate-school-medal-award-winner/)
+
+## April 2026: Mia is named to the University of Washington Husky 100. [[link]](https://www.washington.edu/husky100/)
+
+## November 4, 2025: Paper comparing three ways to track young children's use of powered mobility devices is published in Assistive Technology. [[link]](https://doi.org/10.1080/10400435.2025.2577390)
+
+## October 31 - November 2, 2025: Mia and Bethany Sloane present on engineering and physical therapy collaborations at the APTA Pediatrics Annual Conference in Colorado Springs, CO.
+
+## September 2025: Mia attends the NextProf Nexus Workshop at UC Berkeley.
+
 ## May 15, 2025: Alisha Bose, Spencer Hensley, and Katie Belen Leija present at the UW Undergraduate Research Symposium.
 
 ## May 12, 2025: Mia wins first place in RESNA Student Paper Competition.
